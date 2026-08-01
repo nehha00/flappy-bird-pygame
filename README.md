@@ -1,9 +1,8 @@
-# Flappy Bird — Pygame MCA Practical Project
+# Flappy Bird -python project
 
-A fully procedural, single-file Flappy Bird game built with Python and Pygame. This project uses zero external image or sound assets — everything is dynamically rendered using Pygame vector graphics (`pygame.draw`).
+AFlappy Bird game built with Python and Pygame. This project uses zero external image or sound assets — everything is dynamically rendered using Pygame vector graphics (`pygame.draw`).
 
 ---
-
 ## Features
 
 - **Procedural Graphics**: Bird, pipes, background clouds, stars, and moon are drawn purely using math and geometric shapes.
