@@ -1,6 +1,6 @@
 # Flappy Bird -python project
 
-AFlappy Bird game built with Python and Pygame. This project uses zero external image or sound assets — everything is dynamically rendered using Pygame vector graphics (`pygame.draw`).
+AFlappy Bird game built with Python and Pygame. This project uses zero external image or sound assets — everything is dynamically rendered using Pygame vector graphics
 
 ---
 ## Features
@@ -26,3 +26,4 @@ AFlappy Bird game built with Python and Pygame. This project uses zero external 
 Open your terminal and run:
 ```bash
 pip install pygame
+
